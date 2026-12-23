@@ -1,0 +1,3 @@
+syntax = "proto3";
+
+// Bước tiếp theo sẽ định nghĩa hợp đồng gRPC dùng chung cho Client và Server.
